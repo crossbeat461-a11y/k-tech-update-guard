@@ -8,10 +8,10 @@
 |---|---|
 | ID | `k-tech-update-guard` |
 | Name | K-Tech Update Guard |
-| Author | K-Tech Studio |
+| Author | K-Tech Lab |
 | Repo | `crossbeat461-a11y/k-tech-update-guard` |
 | LP | https://k-tech-update-guard-lp.vercel.app/ |
-| Version | 1.0.4 |
+| Version | 1.0.5 |
 
 ## Privacy
 
@@ -73,7 +73,7 @@ src/version.ts       Semver compare
 
 ## Release
 
-Tag `1.0.4` → GitHub Release with main.js / manifest.json / styles.css.
+Tag `1.0.5` → GitHub Release with main.js / manifest.json / styles.css.
 
 Do not include "Obsidian" in `manifest.json` description.
 Do not include "Plugin" in `manifest.json` name.
