@@ -8,7 +8,7 @@
 
 **[English](#readme-en)** · **[日本語](#readme-ja)**
 
-Website: [k-tech-update-guard-lp.vercel.app](https://k-tech-update-guard-lp.vercel.app/)
+Website: [k-techlab.com/update-guard/](https://k-techlab.com/update-guard/)
 
 K-Tech Lab tool that **checks community updates when you ask**, then lets you **select which ones to install**.
 
@@ -69,7 +69,7 @@ MIT
 
 ## 日本語
 
-紹介ページ: [k-tech-update-guard-lp.vercel.app](https://k-tech-update-guard-lp.vercel.app/)
+紹介ページ: [k-techlab.com/update-guard/](https://k-techlab.com/update-guard/)
 
 ### できること
 
