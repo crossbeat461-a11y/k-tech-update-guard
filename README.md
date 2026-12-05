@@ -10,7 +10,7 @@
 
 Website: [k-tech-update-guard-lp.vercel.app](https://k-tech-update-guard-lp.vercel.app/)
 
-K-Tech Studio tool that **checks community updates when you ask**, then lets you **select which ones to install**.
+K-Tech Lab tool that **checks community updates when you ask**, then lets you **select which ones to install**.
 
 UI languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Spanish, German, French, Portuguese, Russian.
 

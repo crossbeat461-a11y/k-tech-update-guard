@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.5 — 2026-12-05
+
+### Changed
+
+- Author display name: K-Tech Studio → **K-Tech Lab** (`manifest.json`, README). No behavior changes.
+
+### 日本語
+
+- 作者表記を K-Tech Lab に変更（機能変更なし）
+
 ## 1.0.4
 
 - Fix community review warning: typed check result and dedupe error messages without unsafe calls
