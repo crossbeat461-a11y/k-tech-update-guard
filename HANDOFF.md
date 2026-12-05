@@ -10,7 +10,7 @@
 | Name | K-Tech Update Guard |
 | Author | K-Tech Lab |
 | Repo | `crossbeat461-a11y/k-tech-update-guard` |
-| LP | https://k-tech-update-guard-lp.vercel.app/ |
+| LP | https://k-techlab.com/update-guard/ |
 | Version | 1.0.5 |
 
 ## Privacy
