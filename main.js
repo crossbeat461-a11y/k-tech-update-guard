@@ -75,7 +75,7 @@ function isBratManaged(repo, bratRepos) {
 // src/constants.ts
 var PLUGIN_ID = "k-tech-update-guard";
 var PLUGIN_NAME = "K-Tech Update Guard";
-var FUNDING_URL = "https://buymeacoffee.com/k_tech_studio";
+var FUNDING_URL = "https://buymeacoffee.com/k_tech_lab";
 var OWN_REPO = "crossbeat461-a11y/k-tech-update-guard";
 var COMMUNITY_PLUGINS_URL = "https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugins.json";
 var COMMUNITY_THEMES_URL = "https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-css-themes.json";
