@@ -1,6 +1,6 @@
 export const PLUGIN_ID = "k-tech-update-guard";
 export const PLUGIN_NAME = "K-Tech Update Guard";
-export const FUNDING_URL = "https://buymeacoffee.com/k_tech_studio";
+export const FUNDING_URL = "https://buymeacoffee.com/k_tech_lab";
 export const OWN_REPO = "crossbeat461-a11y/k-tech-update-guard";
 
 export const COMMUNITY_PLUGINS_URL =

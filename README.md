@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/github/license/crossbeat461-a11y/k-tech-update-guard?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/actions/workflow/status/crossbeat461-a11y/k-tech-update-guard/release.yml?style=for-the-badge&label=Release)](https://github.com/crossbeat461-a11y/k-tech-update-guard/actions/workflows/release.yml)
 ![App 1.8.7+](https://img.shields.io/badge/App-1.8.7%2B-483699?style=for-the-badge)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 **[English](#readme-en)** · **[日本語](#readme-ja)**
 
@@ -51,7 +51,7 @@ UI languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean
 
 ### Support
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 A thank-you dialog appears once on install and once after each update of this tool.
 
@@ -104,7 +104,7 @@ MIT
 
 ### 支援
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 案内は **インストール時** と **このツール自身の更新時** に1回ずつ出ます。
 
