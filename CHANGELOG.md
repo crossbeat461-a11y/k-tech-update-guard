@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6 — 2026-12-06
+
+### Changed
+
+- Buy Me a Coffee support URL → `k_tech_lab` (`fundingUrl` / settings). No behavior changes.
+
 ## 1.0.5 — 2026-12-05
 
 ### Changed
